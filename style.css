@@ -1,0 +1,7 @@
+body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:24px;background:#f7f7f7;color:#222}
+.container{max-width:760px;margin:auto}
+canvas{background:#111;border-radius:8px;display:block;margin-bottom:12px}
+.controls{display:flex;gap:12px;align-items:center}
+button{padding:8px 12px;border-radius:6px;border:none;background:#0b74de;color:#fff;cursor:pointer}
+#status{font-weight:600}
+#score{font-weight:700}
